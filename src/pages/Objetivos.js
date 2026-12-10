@@ -1,12 +1,13 @@
 import React from 'react';
 import BackLink from '../components/BackLink';
 
-// TODO: reemplazar el objetivo general y los específicos por los reales del curso
+// Objetivos del curso de Cómputo en la Nube
 function Objetivos() {
   const objetivosEspecificos = [
-    '[Objetivo específico 1]',
-    '[Objetivo específico 2]',
-    '[Objetivo específico 3]',
+    'Identificar las características, ventajas, desventajas y riesgos de la computación en la nube, así como sus tipos de servicio y modelos de implementación.',
+    'Desplegar servidores y aplicaciones web en plataformas en la nube como AWS y Microsoft Azure.',
+    'Utilizar virtualización y contenedores, con VirtualBox y Docker, para armar servidores y trasladar aplicaciones entre equipos.',
+    'Aplicar medidas básicas de seguridad en la nube, como el manejo de permisos, los respaldos y el control de privilegios.',
   ];
 
   return (
@@ -14,7 +15,11 @@ function Objetivos() {
       <BackLink />
       <h2>Objetivos</h2>
       <h3>Objetivo general</h3>
-      <p>[Objetivo general del curso]</p>
+      <p>
+        Implementar soluciones de cómputo en la nube mediante servicios de
+        proveedores como AWS y Microsoft Azure, virtualización y contenedores,
+        para desplegar aplicaciones web de forma segura.
+      </p>
       <h3>Objetivos específicos</h3>
       <ul>
         {objetivosEspecificos.map((obj, i) => (
