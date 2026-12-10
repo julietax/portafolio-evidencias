@@ -3,16 +3,7 @@
 // No hace falta tocar ningún otro archivo: Evidencias.js las recorre automáticamente.
 
 const evidencias = [
-  {
-    id: 1,
-    titulo: 'Despliegue de servidor Apache en AWS',
-    fecha: '[dd/mm/aaaa]',
-    descripcion:
-      'Actividad de despliegue en la nube: creación de cuenta estudiantil en una plataforma cloud, renta de un servidor Ubuntu mínimo y publicación de un formulario de login con Apache2.',
-    resultados: '[Qué aprendiste / qué lograste con esta actividad]',
-    reflexion: '[Tu reflexión personal sobre esta evidencia]',
-  },
-   {
+    {
     id: 2,
     titulo: 'Unidad 3 - Actividad 3.1: Modelo de arquitectura web local',
     fecha: '[05/10/2026]',
