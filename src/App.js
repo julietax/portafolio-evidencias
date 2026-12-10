@@ -1,6 +1,6 @@
 import React from 'react';
 import './App.css';
-import { BrowserRouter, Routes, Route } from 'react-router-dom';
+import { HashRouter, Routes, Route } from 'react-router-dom';
 import Layout from './components/Layout';
 import Home from './pages/Home';
 import Introduccion from './pages/Introduccion';
@@ -11,10 +11,10 @@ import Conclusion from './pages/Conclusion';
 import Anexos from './pages/Anexos';
 
 // Cada Route es una "pantalla" distinta con su propia URL.
-// Todas comparten el Layout (navbar + footer); solo cambia lo de en medio.
+// Usamos HashRouter porque GitHub Pages no soporta rutas normales.
 function App() {
   return (
-    <BrowserRouter>
+    <HashRouter>
       <Routes>
         <Route path="/" element={<Layout />}>
           <Route index element={<Home />} />
@@ -26,7 +26,7 @@ function App() {
           <Route path="anexos" element={<Anexos />} />
         </Route>
       </Routes>
-    </BrowserRouter>
+    </HashRouter>
   );
 }
 
