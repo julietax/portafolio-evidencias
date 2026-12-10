@@ -15,38 +15,38 @@ const evidencias = [
    {
     id: 2,
     titulo: 'Unidad 3 - Actividad 3.1: Modelo de arquitectura web local',
-    fecha: '[dd/mm/aaaa]',
+    fecha: '[05/10/2026]',
     descripcion:
       'Instalamos tres servidores de red con Ubuntu 24.04 en su versión mínima, sin entorno gráfico, dentro de VirtualBox. En el primero se instalaron Apache2, PHP y MySQL, y después se clonó dos veces para tener los servidores A, B y C.',
     resultados:
       'Quedaron tres máquinas virtuales Ubuntu. El servidor A tiene dos tarjetas de red: una en modo adaptador puente, para la red pública, y otra en una red interna llamada redprivada. Los servidores B y C solo tienen la tarjeta de red interna.',
     reflexion:
       'Esta actividad me ayudó a entender cómo se separa una arquitectura web en varios servidores y por qué solo uno necesita estar expuesto. También vi que clonar una máquina ahorra mucho tiempo al armar varios servidores iguales.',
-    enlace: './evidencias/actividad-3-1.pdf',
+    enlace: './docs/actividad-3-1.pdf',
   },
   {
     id: 3,
     titulo: 'Unidad 3 - Actividad 3.2: Microservicios de Microsoft Azure',
-    fecha: '[dd/mm/aaaa]',
+    fecha: '[07/10/2026]',
     descripcion:
       'Usamos el servicio Azure Maps para consultar el clima de una ciudad desde una página web. Como hubo problemas al crear la cuenta desde el portal, la creamos en Cloud Shell con un ciclo que prueba las regiones permitidas en la suscripción hasta que una la acepta.',
     resultados:
       'Se creó la cuenta maps-clima-juli, se obtuvo la clave desde la terminal y se configuró CORS para permitir el origen http://localhost:5500. La página El clima de tu ciudad regresó datos correctos: Saltillo con 13.5 °C y parcialmente nublado, y Cancún con 27.1 °C y nublado.',
     reflexion:
       'Aprendí que un servicio en la nube se puede crear desde la terminal y usar desde una página propia, y que las claves de acceso y CORS son parte importante de usar una API de forma segura.',
-    enlace: './evidencias/actividad-3-2.pdf',
+    enlace: './docs/actividad-3-2.pdf',
   },
   {
     id: 4,
     titulo: 'Unidad 3 - Actividad 3.3: Conceptos de virtualización y dockerización',
-    fecha: '[dd/mm/aaaa]',
+    fecha: '[15/10/2026]',
     descripcion:
       'Completamos el capítulo 1 del curso en línea Contenedores y virtualización, llamado Fundamentos de la containerización y la virtualización. Ahí se explica qué es la virtualización, sus ventajas y cómo surgieron los contenedores como una alternativa más ligera.',
     resultados:
       'El capítulo quedó al 100 % y la plataforma lo marcó como completado. Se vieron las diferencias principales entre contenedores y máquinas virtuales para elegir la solución adecuada según la necesidad.',
     reflexion:
       'Este curso me dio la base teórica para la práctica de Docker: ahora entiendo por qué un contenedor es más ligero que una máquina virtual.',
-    enlace: './evidencias/actividad-3-3.pdf',
+    enlace: './docs/actividad-3-3.pdf',
   },
   {
     id: 5,
@@ -58,7 +58,7 @@ const evidencias = [
       'El ID de la imagen coincidió en Windows y en Ubuntu, con la misma plataforma linux/amd64. En Ubuntu se levantó el contenedor y la página se abrió desde Windows en http://192.168.100.149:8080. El contenedor de Ubuntu es independiente del de Windows, porque se trasladó la imagen y no un contenedor encendido.',
     reflexion:
       'Con esta práctica entendí la diferencia entre una imagen y un contenedor, y que una imagen se puede llevar de un equipo a otro sin instalar nada más que Docker.',
-    enlace: './evidencias/actividad-3-4.pdf',
+    enlace: './docs/actividad-3-4.pdf',
   },
 ];
 
