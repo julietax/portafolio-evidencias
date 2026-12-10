@@ -22,7 +22,7 @@ const evidencias = [
       'Quedaron tres máquinas virtuales Ubuntu. El servidor A tiene dos tarjetas de red: una en modo adaptador puente, para la red pública, y otra en una red interna llamada redprivada. Los servidores B y C solo tienen la tarjeta de red interna.',
     reflexion:
       'Esta actividad me ayudó a entender cómo se separa una arquitectura web en varios servidores y por qué solo uno necesita estar expuesto. También vi que clonar una máquina ahorra mucho tiempo al armar varios servidores iguales.',
-    enlace: './docs/actividad-3-1.pdf',
+    enlace: './docs/3_1_Implementar_un_modelo_de_arquitectura_web_local.pdf',
   },
   {
     id: 3,
