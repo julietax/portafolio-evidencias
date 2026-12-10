@@ -8,9 +8,8 @@ function Introduccion() {
       <BackLink />
       <h2>Introducción</h2>
       <p>
-        [Escribe aquí una breve descripción del propósito del portafolio: qué se
-        documenta, por qué es importante y cuál fue el enfoque o metodología que
-        seguiste a lo largo del curso.]
+        En este sitio se muestran y documentan las evidencias de las actividades realizadas en la materia de 
+    Cómputo en la nube en el periodo de agosto-diciembre del año 2026. Van desde la unidad 1 hasta la unidad 4 que fueron presentadas a lo largo de la materia.
       </p>
     </section>
   );
