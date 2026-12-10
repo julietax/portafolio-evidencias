@@ -129,6 +129,16 @@
   margin-bottom: 10px;
 }
 
+/* --- Documentos de cada evidencia y títulos de unidad --- */
+.evidence-archivos ul {
+  margin-left: 20px;
+  font-size: 0.9rem;
+}
+
+.unidad-titulo {
+  margin-top: 40px;
+}
+
 /* --- Footer --- */
 .footer {
   text-align: center;
